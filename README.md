@@ -29,3 +29,20 @@ npm test
 ## Database
 
 SQLite database (`employee-attendance.db`) is stored in Electron's `userData` directory and initialized automatically with `employees` and `attendance` tables.
+
+## Screenshots
+
+### Attendance → Summary
+![Attendance Summary](docs/screenshots/attendance-summary.png)
+
+### Attendance → MarkAttendance
+![Mark Attendance](docs/screenshots/attendance-mark.png)
+
+### Attendance → View and Edit
+![View and Edit Attendance](docs/screenshots/attendance-view-edit.png)
+
+### Employee → Manage
+![Manage Employees](docs/screenshots/employee-manage.png)
+
+### Employee → Register
+![Register Employee](docs/screenshots/employee-register.png)

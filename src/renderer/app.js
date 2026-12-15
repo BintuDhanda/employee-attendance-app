@@ -561,7 +561,7 @@ function renderSummaryTable(employees) {
             <td>${e.absent_days}</td>
             <td>${e.leave_days}</td>
             <td>
-              <span class="progress-track"><span class="progress-fill" style="width:${e.attendance_rate}%"></span></span>
+              <progress class="attendance-progress" max="100" value="${e.attendance_rate}"></progress>
               <strong>${e.attendance_rate}%</strong>
             </td>
           </tr>

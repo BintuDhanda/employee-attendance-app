@@ -344,7 +344,7 @@ tbody tr:hover {
 .status-pills {
   display: inline-flex;
   gap: 4px;
-  flex-wrap: wrap;
+  flex-wrap: nowrap;
 }
 
 .status-pill {
@@ -352,9 +352,10 @@ tbody tr:hover {
   background: #fff;
   color: var(--text-muted);
   border-radius: 6px;
-  padding: 4px 8px;
+  padding: 4px 7px;
   font-size: 11.5px;
   font-weight: 600;
+  white-space: nowrap;
   cursor: pointer;
 }
 
@@ -388,19 +389,25 @@ tbody tr:hover {
   color: #fff;
 }
 
-.progress-track {
+.attendance-progress {
   width: 90px;
   height: 7px;
-  border-radius: 999px;
-  background: #e2e8f0;
-  overflow: hidden;
-  display: inline-block;
   vertical-align: middle;
   margin-right: 8px;
+  appearance: none;
+  -webkit-appearance: none;
+  border: none;
+  border-radius: 999px;
+  overflow: hidden;
+  background: #e2e8f0;
 }
 
-.progress-fill {
-  height: 100%;
+.attendance-progress::-webkit-progress-bar {
+  background: #e2e8f0;
+  border-radius: 999px;
+}
+
+.attendance-progress::-webkit-progress-value {
   background: var(--primary);
   border-radius: 999px;
 }
